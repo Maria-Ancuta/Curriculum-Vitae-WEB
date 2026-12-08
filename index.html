@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofoliu Personal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="main-nav" aria-label="Navigare principală">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <div id="nav-links" class="nav-links">
+            <a class="nav-link active" href="#acasa" data-page="acasa"><i class="fa-solid fa-house"></i> Acasă</a>
+            <a class="nav-link" href="#despre" data-page="despre"><i class="fa-solid fa-user"></i> Despre</a>
+            <a class="nav-link" href="#proiecte" data-page="proiecte"><i class="fa-solid fa-folder-open"></i> Proiecte</a>
+            <a class="nav-link" href="#contact" data-page="contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="acasa" class="page active-page">
+            <header class="profile-section">
+                <div class="container profile-container">
+                    <img src="profil3.jpg" alt="Poza de profil" class="profile-img">
+                    <div class="profile-text">
+                        <h1>Ancuța Maria</h1>
+                        <h2>Software Sales & Software Engineering Student</h2>
+                        <p>HTML5 | CSS3 | JavaScript | C++ | C# | Java | SQL | Git/GitHub | OOP | Structuri de Date și Algoritmi | Consultanță IT</p>
+                    </div>
+                </div>
+            </header>
+
+            <div class="container home-content">
+                <p class="home-kicker">Portofoliu personal</p>
+                <h2>Solutii Digitale</h2>
+                <p>Sunt studentă la Ingineria Calculatoarelor și pasionată de tehnologie, dezvoltare software și vânzări IT. Mă implic activ în proiecte, voluntariat și antreprenoriat, iar scopul meu este să transform ideile în soluții digitale utile și în relații profesionale de încredere.</p>
+                <div class="home-actions">
+                    <a class="btn-primary" href="#proiecte" data-page="proiecte">Vezi proiectele</a>
+                    <a class="btn-secondary" href="#contact" data-page="contact">Contactează-mă</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="despre" class="page">
+            <div class="container page-content">
+                <h2 class="page-title"><i class="fa-solid fa-user"></i> Despre mine</h2>
+                <p class="page-intro">Profilul meu profesional reunește tehnologie, comunicare și dezvoltare de afaceri.</p>
+
+                <div class="cv-section">
+                    <div class="education">
+                        <h3><i class="fa-solid fa-graduation-cap"></i> Educație</h3>
+                        <div class="cv-item">
+                            <h4>Facultatea de Inginerie „Hermann Oberth”</h4>
+                            <p class="date">2024 - Prezent</p>
+                            <p>Specializarea Calculatoare</p>
+                        </div>
+                        <div class="cv-item">
+                            <h4>Liceul Teoretic „Onisifor Ghibu”</h4>
+                            <p class="date">2019 - 2023</p>
+                        </div>
+                    </div>
+
+                    <div class="experience">
+                        <h3><i class="fa-solid fa-briefcase"></i> Experiență de muncă</h3>
+                        <div class="cv-item">
+                            <h4>Fondator & Tech Sales Specialist — Business Personal</h4>
+                            <p class="date">8 Mai 2026 - Prezent</p>
+                            <p>Conducerea propriului business axat pe vânzarea de soluții software și achiziția de clienți pentru proiecte de dezvoltare web și creare de site-uri personalizate.</p>
+                        </div>
+                        <div class="cv-item">
+                            <h4>Consultant Imobiliar — MAAC Imobiliare</h4>
+                            <p class="date">7 Iunie 2025 - 7 Aprilie 2026</p>
+                            <p>Gestionarea relațiilor cu clienții și promovarea ofertelor imobiliare, cu accent pe comunicare eficientă, negociere și identificarea nevoilor clienților.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="additional-cv-grid">
+                    <div class="volunteering">
+                        <h3><i class="fa-solid fa-hand-holding-heart"></i> Voluntariat</h3>
+                        <div class="cv-item">
+                            <h4>Coordonator departament Fundraising și Human Resource</h4>
+                            <p class="date">Asociația Studențească BiT — 2025 - Prezent</p>
+                        </div>
+                        <div class="cv-item">
+                            <h4>Voluntar Innovation Week 2026</h4>
+                            <p class="date">2026</p>
+                        </div>
+                    </div>
+
+                    <div class="courses">
+                        <h3><i class="fa-solid fa-certificate"></i> Cursuri relevante</h3>
+                        <div class="cv-item">
+                            <h4>ESCR by NXP</h4>
+                            <p class="date">30 Noiembrie 2026 - Prezent</p>
+                        </div>
+                        <div class="cv-item">
+                            <h4>Arduino BiT &amp; NXP Workshop</h4>
+                            <p class="date">Octombrie - Decembrie 2025</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proiecte" class="page">
+            <div class="container page-content portfolio-section">
+                <h2 class="page-title"><i class="fa-brands fa-github"></i> Proiectele mele</h2>
+                <p class="subtitle">Proiecte preluate în timp real prin GitHub API</p>
+                <div id="github-projects" class="projects-grid">
+                    <p class="loading">Se încarcă proiectele...</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="page">
+            <div class="container page-content">
+                <h2 class="page-title"><i class="fa-solid fa-envelope"></i> Contact</h2>
+                <p class="page-intro">Îți dorești o colaborare sau ai o întrebare? Trimite-mi un mesaj.</p>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-card"><i class="fa-solid fa-user"></i><div><span>Nume</span><strong>Ancuța Maria</strong></div></div>
+                        <div class="contact-card"><i class="fa-solid fa-location-dot"></i><div><span>Locație</span><strong>Sibiu, România</strong></div></div>
+                        <div class="contact-card"><i class="fa-solid fa-at"></i><div><span>Email</span><a href="mailto:maria.ancuta.2004@gmail.com">maria.ancuta.2004@gmail.com</a></div></div>
+                        <div class="contact-card"><i class="fa-solid fa-phone"></i><div><span>Telefon</span><a href="tel:+40771233199">+40 771 233 199</a></div></div>
+                        <div class="contact-card"><i class="fa-brands fa-github"></i><div><span>GitHub</span><a href="https://github.com/Maria-Ancuta" target="_blank">Maria-Ancuta</a></div></div>
+                    </div>
+
+                    <form class="contact-form" id="contact-form">
+                        <label for="name">Nume</label>
+                        <input id="name" name="name" type="text" placeholder="Numele tău" required>
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" placeholder="email@example.com" required>
+                        <label for="message">Mesaj</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Scrie mesajul aici..." required></textarea>
+                        <button type="submit" class="btn-primary">Trimite mesajul</button>
+                        <p id="form-status" class="form-status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ancuța Maria.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
